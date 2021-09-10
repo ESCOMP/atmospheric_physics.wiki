@@ -11,6 +11,7 @@ Constant         | CCPP Standard Name
 `avogad`         | `avogadro_number`
 `boltz`          | `boltzmann_constant`
 `cday`           | `seconds_in_calendar_day`
+`cpair`          | `specific_heat_of_dry_air_at_constant_pressure`
 `cpliq`          | `specific_heat_of_liquid_water_at_20c`
 `latvap`         | `latent_heat_of_vaporization_of_water_at_0c`
 
