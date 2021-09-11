@@ -15,9 +15,9 @@ Constant         | CCPP Standard Name
 `cpliq`          | `specific_heat_of_liquid_water_at_20c`
 `latvap`         | `latent_heat_of_vaporization_of_water_at_0c`
 
-### CAM state and ptend variables
+### CAM state variables
 
-CAM Variable      | CCPP Standard Name
+CAM Variable      | CCPP CAM Standard Name
 ----------------  | -------------------
 `state%lat`       | `latitude`
 `state%lon`       | `longitude`
@@ -44,6 +44,28 @@ CAM Variable      | CCPP Standard Name
 `state%lnpint`    | `ln_air_pressure_at_interface`
 `state%lnpintdry` | `ln_air_pressure_of_dry_air_at_interface`
 `state%zi`        | `geopotential_height_at_interface`
+`state%te_ini`    | `CAM: vertically integrated total (kinetic + static) energy of initial state`
+`state%te_cur`    | `CAM: vertically integrated total (kinetic + static) energy of current state`
+`state%tw_ini`    | `CAM: vertically integrated total water of initial state`
+`state%tw_cur`    | `CAM: vertically integrated total water of new state`
+`state%count`     | `CAM: count of values with significant energy or water imbalances`
+
+Need `state%q` names
+
+### CAM ptend variables
+
+CAM Variable      | CCPP Standard Name
+----------------  | -------------------
 `ptend%s`         | `heating_rate`
 `ptend%u`         | `tendency_of_x_wind`
 `ptend%v`         | `tendency_of_y_wind`
+`ptend%top_level` | `CAM: top level index of non-zero tendencies`
+`ptend%bot_level` | `CAM: bottom level index of non-zero tendencies`
+`ptend%hflx_srf`  | `CAM: net heat flux at surface (W/m2)`
+`ptend%hflx_top`  | `CAM: net heat flux at top of model (W/m2)`
+`ptend%taux_srf`  | `CAM: net zonal stress at surface (Pa)`
+`ptend%taux_top`  | `CAM: net zonal stress at top of model (Pa)`
+`ptend%tauy_srf`  | `CAM: net meridional stress at surface (Pa)`
+`ptend%taut_top`  | `CAM: net meridional stress at top of model (Pa)`
+
+Need `ptend%cflx_srf` and `ptend%cflx_top` names
