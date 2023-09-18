@@ -39,6 +39,30 @@ Where `<tag>` is the new tag name (which should follow the naming convention sho
 
 After which the new tag should now exist in the NCAR/atmospheric_physics repo.
 
+## Tag naming conventions
+
+All NCAR/atmospheric_physics tags should look like the following:
+
+`atmos_physX_YY_ZZZ`
+
+Where `X` is the major release version (which should almost always be left as-is), `YY` is for whenever a new physics scheme or suite is added, and `zz` is for any other minor release/bug fix.
+
+So, for example, if the latest tag is:
+
+`atmos_phys0_05_025`
+
+And you want to tag a new commit that fixed a bug, then the new tag should be:
+
+`atmos_phys0_05_026`
+
+However, if you instead added an entirely new physics scheme to the repo, then the new tag should be:
+
+`atmos_phys0_06_000`
+
+Hope that helps, and good luck with tagging!
+
+
+
  
 
 
