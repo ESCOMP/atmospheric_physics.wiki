@@ -106,7 +106,7 @@ where `<message>` is a short descriptor or sentence stating what the commits are
 
 **1.  Go to the NCAR atmospheric_physics repo, and click on the "Pull requests" tab.**  
 
- [[workflow_images/ADF_PR_tab_circle.png]]
+ [[workflow_images/atm_phys_PR_tab_circle.png]]
 
 **2.  There, you should see a "New pull request" button, which you should click.**
 
@@ -116,7 +116,7 @@ where `<message>` is a short descriptor or sentence stating what the commits are
 
  [[workflow_images/compare_forks_link.png]]
 
-**4.  You should now see two new pull down boxes (to the right of an arrow).  Using those pull down boxes, select your fork (which should be `<username>/ADF`):**
+**4.  You should now see two new pull down boxes (to the right of an arrow).  Using those pull down boxes, select your fork (which should be `<username>/atmospheric_physics`):**
 
   [[workflow_images/fork_repo_dropdown.png]]
 
