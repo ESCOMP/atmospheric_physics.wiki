@@ -2,6 +2,7 @@
 
 ## Physics development workflow
 
+* [Developer Guide](https://github.com/NCAR/atmospheric_physics/wiki/Developer-Guide)
 * [Tagging Instructions](https://github.com/NCAR/atmospheric_physics/wiki/Tagging-Instructions)
 
 ## Useful Links:
