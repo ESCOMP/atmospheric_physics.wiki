@@ -1,31 +1,25 @@
-Here you can find the list of steps for contributing your code, scripts, or bug fixes to the ADF diagnostics package.  
+Here you can find the list of steps for contributing your code, scripts, or bug fixes to the `atmospheric_physics` CCPP repo, for eventual use in the CAM-SIMA model.  
 
-If you have an troubles with any of the steps listed here then please post your problem or question to the ADF discussions page.  
+## First step
 
-## First steps
-
-1.  If dealing with a "bug", then please check the [ADF discussions](https://github.com/NCAR/ADF/discussions) to make sure that your particular bug doesn't already have a solution (i.e. that it isn't user error).
-
-2.  Open an [issue](https://github.com/NCAR/ADF/issues/new/choose), and describe the bug or new feature you are planning to add by selecting the relevant template.  Please try to add any relevant labels that might relate to your issue (e.g. "bug", "plotting", "config files").  Please note that you can add more than one label, so add as many as you think apply.  Finally, if you are planning to commit the bug fix or feature yourself then please add yourself as the "Assignee".  Otherwise just leave that field blank.
-
-3.  If adding a new python script to the ADF, then it might also help to follow these [instructions](https://github.com/NCAR/ADF/wiki/ADF-python-API) for linking your python script to the ADF.
+1.  Open an [issue](https://github.com/NCAR/atmospheric_physics/issues/new), and describe the bug you ran into or new feature you want added. If you are planning to commit the bug fix or feature yourself then please add yourself as the "Assignee".  Otherwise just leave that field blank.
 
 ## Setting up your local git environment (these steps will likely only need to be done once):
 
-**1.  Make a fork of the ADF repo.**
+**1.  Make a fork of the atmospheric_physics repo.**
 
-Instructions for how to make a fork on Github in general can be found online [here](https://docs.github.com/en/get-started/quickstart/fork-a-repo#forking-a-repository).  Just replace the example "Spoon-Knife repo with the ADF.
+Instructions for how to make a fork on Github in general can be found online [here](https://docs.github.com/en/get-started/quickstart/fork-a-repo#forking-a-repository).  Just replace the example "Spoon-Knife repo with atmospheric_physics.
 
 **2.  Clone your fork to your local system:**
 
 ```
-   git clone https://github.com/<GitHub userid>/ADF
-   cd ADF
+   git clone https://github.com/<GitHub userid>/atmospheric_physics
+   cd atmospheric_physics
 ```
 **3.  Add the NCAR repo as a remote to your locally cloned fork:**
 
 ```
-   git remote add upstream https://github.com/NCAR/ADF.git
+   git remote add upstream https://github.com/NCAR/atmospheric_physics.git
 ```
 
 ## Updating your code with changes from the repo
@@ -60,7 +54,7 @@ Of course, if you run into any problems with either method then please create a 
 
 ## Committing code 
 
-**1.  If applying a small change (e.g. ~10 lines), then go straight to step 4.  However, if applying a large (e.g. >100 lines) modification, then create a new branch:**
+**1. Create a new branch:**
 
 ```
    git checkout -b cool_new_feature
@@ -83,10 +77,10 @@ where `cool_new_feature` is an example branch name (you can use any name you wan
 This will provide a list of all modified files.  For each one of those files whose modifications you want to add to the main package, you will do the following:
 
 ```
-   git add awesome_script.py
+   git add awesome_scheme.meta
 ```
 
-Where `awesome_script.py` should be replaced with whatever your file name is.  Do this for each file you want to include.  If you are confident that every file listed by `git status` needs to be added, then you can do it all at once by doing:
+Where `awesome_script.meta` should be replaced with whatever your file name is.  Do this for each file you want to include.  If you are confident that every file listed by `git status` needs to be added, then you can do it all at once by doing:
 
 ```
    git add -A
@@ -110,7 +104,7 @@ where `<message>` is a short descriptor or sentence stating what the commits are
 
 ## Creating a Pull Request (PR)
 
-**1.  Go to the NCAR ADF repo, and click on the "Pull requests" tab.**  
+**1.  Go to the NCAR atmospheric_physics repo, and click on the "Pull requests" tab.**  
 
  [[workflow_images/ADF_PR_tab_circle.png]]
 
@@ -142,17 +136,17 @@ where `<message>` is a short descriptor or sentence stating what the commits are
 
 on a separate line in your text box, where `#XXX` is the number associated with the related issue.  Please note that you also don't have to used the word `Fixes`, but can use any of the Github-approved [keywords](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword).
 
-**7.  Add any relevant labels to the Pull request, add yourself as the assignee, and add "nusbaume" as a reviewer, along with anyone else who you want to review your code changes.**
+**7.  Add any relevant labels to the Pull request, add yourself as the assignee, and add any reviewers you would like to have.  Otherwise the core SE team will add reviewers for you.
 
 **8.  During this time automated unit tests will be run (you can see them by looking at the box above the "Merge pull request" button).  If one of them should fail then you will likely get an email with a title labeled "PR run failed".  For now feel free to ignore this email, as whatever the issue was will be raised during code review.**
 
-**9.  If you get any change requests during code review, then simply apply those changes in the same way you applied your original modifications.  Please note that once you `push` your changes then the PR will automatically be updated, and the unit tests will be re-run.**
+**9.  If you get any change requests during code review, then simply apply those changes in the same way you applied your original modifications.  Please note that once you `push` your changes then the PR will automatically be updated.**
 
-**10.  Once all unit tests pass, and all reviewers sign off on your modifications, then the PR will be merged.  Congratulations!  Your code is now in the ADF!**
+**10.  Once all reviewers sign off on your modifications, then the PR will be merged.  Congratulations!  Your code is now in atmospheric_physics!**
 
 ##  Removing old branches
 
-Once your modifications have been merged into the official CAM repo, you may have no more use for the local fork branch created to develop those modifications.  In that case, you can remove the branch both from your local cloned repo and your ADF fork:
+Once your modifications have been merged into the official CAM repo, you may have no more use for the local fork branch created to develop those modifications.  In that case, you can remove the branch both from your local cloned repo and your atmospheric_physics fork:
 
 **1.   First, make sure your local repo isn't checking out the old branch, by simply checking out a different branch:**
 ```
