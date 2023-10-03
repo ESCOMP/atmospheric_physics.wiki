@@ -134,15 +134,13 @@ where `<message>` is a short descriptor or sentence stating what the commits are
    Fixes #XXX
 ```
 
-on a separate line in your text box, where `#XXX` is the number associated with the related issue.  Please note that you also don't have to used the word `Fixes`, but can use any of the Github-approved [keywords](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword).
+on a separate line in your text box, where `#XXX` is the number associated with the related issue. This can be repeated for each separate issue "fixed" by the PR.  Also Please note that you also don't have to used the word `Fixes`, but can use any of the Github-approved [keywords](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword).
 
-**7.  Add any relevant labels to the Pull request, add yourself as the assignee, and add any reviewers you would like to have.  Otherwise the core SE team will add reviewers for you.
+**7.  Add any relevant labels to the Pull request, add yourself as the assignee, and add any reviewers you would like to have.  Otherwise the core SE team will add reviewers for you.**
 
-**8.  During this time automated unit tests will be run (you can see them by looking at the box above the "Merge pull request" button).  If one of them should fail then you will likely get an email with a title labeled "PR run failed".  For now feel free to ignore this email, as whatever the issue was will be raised during code review.**
+**8.  If you get any change requests during code review, then simply apply those changes in the same way you applied your original modifications.  Please note that once you `push` your changes then the PR will automatically be updated.**
 
-**9.  If you get any change requests during code review, then simply apply those changes in the same way you applied your original modifications.  Please note that once you `push` your changes then the PR will automatically be updated.**
-
-**10.  Once all reviewers sign off on your modifications, then the PR will be merged.  Congratulations!  Your code is now in atmospheric_physics!**
+**9.  Once all reviewers sign off on your modifications, then the PR will be merged.  Congratulations!  Your code is now in atmospheric_physics!**
 
 ##  Removing old branches
 
