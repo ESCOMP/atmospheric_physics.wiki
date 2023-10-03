@@ -102,6 +102,38 @@ where `<message>` is a short descriptor or sentence stating what the commits are
    git push
 ```
 
+## ChangeLog and NamesNotInDictionary.txt
+
+Before any changes can be officially accepted and merged into atmospheric_physics, the branch must contain an update to the `ChangeLog` and `NamesNotInDictionary.txt` files.
+
+### ChangeLog
+
+**1. Copy the text in `doc/ChangeLog_template` to the top of `doc/ChangeLog`**
+
+**2. Fill out the new `ChangeLog` entry with the relevant information for your branch/PR.**
+
+Please note that some of this info won't be known until after the PR itself has been created using the steps below.
+
+Hint:  When filling out the section labeled `List all existing files...`, you can use the command `git diff --name-status SHA`, where `SHA` is the hash of the last official `NCAR/atmospheric_physics` commit.
+
+### NamesNotInDictionary.txt
+
+**1.  Clone the CCPP standard names dictionary.**
+
+`git clone https://github.com/ESCOMP/CCPPStandardNames.git`
+
+**2. Run the "meta_stdname_check.py" script to generate a new "NamesNotInDictionary.txt" file.**
+
+`CCPPStandardNames/tools/meta_stdname_check.py -m </path/to/atm_phys_repo> -s CCPPStandardNames/standard_names.xml > NamesNotInDictionary.txt`
+
+Where `</path/to/atm_phys_repo>` is a path to the head of your atmospheric_physics repo with all of the relevant changes.
+
+**3.  Replace old names file with new one.**
+
+`cp NamesNotInDictionary.txt </path/to/atm_phys_repo>/doc/NamesNotInDictionary.txt`
+
+Finally, once both the `ChangeLog` and `NamesNotInDictionary.txt` files have been updated, then commit and push them to your branch/fork on Github following the instructions in the section above.  
+
 ## Creating a Pull Request (PR)
 
 **1.  Go to the NCAR atmospheric_physics repo, and click on the "Pull requests" tab.**  
