@@ -172,7 +172,9 @@ on a separate line in your text box, where `#XXX` is the number associated with 
 
 **8.  If you get any change requests during code review, then simply apply those changes in the same way you applied your original modifications.  Please note that once you `push` your changes then the PR will automatically be updated.**
 
-**9.  Once all reviewers sign off on your modifications, then the PR will be merged.  Congratulations!  Your code is now in atmospheric_physics!**
+**9.  Once all reviewers sign off on your modifications, then the PR will be merged.  Congratulations!  Your code is now in [atmospheric_physics!**
+
+**10. Finally, if you have write access to the repo, then also make sure to tag your new PR merge commit following the atmospheric_physics [tagging instructions](https://github.com/ESCOMP/atmospheric_physics/wiki/Tagging-Instructions).**
 
 ##  Removing old branches
 
