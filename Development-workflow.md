@@ -105,7 +105,7 @@ where `<message>` is a short descriptor or sentence stating what the commits are
 
 ## ChangeLog and NamesNotInDictionary.txt
 
-Before any changes can be officially accepted and merged into atmospheric_physics, the branch must contain an update to the `ChangeLog` and `NamesNotInDictionary.txt` files.
+Before any changes can be officially accepted and merged into the atmospheric_physics main (release) branch, the branch must contain an update to the `ChangeLog` and `NamesNotInDictionary.txt` files.
 
 ### ChangeLog
 
@@ -176,6 +176,10 @@ on a separate line in your text box, where `#XXX` is the number associated with 
 **9.  Once all reviewers sign off on your modifications, then the PR will be merged.  Congratulations!  Your code is now in [atmospheric_physics!**
 
 **10. Finally, if you have write access to the repo, then also make sure to tag your new PR merge commit following the atmospheric_physics [tagging instructions](https://github.com/ESCOMP/atmospheric_physics/wiki/Tagging-Instructions).**
+
+## Main branch updates
+
+In general all new code contributions should go into the "development" branch, with the main branch only updated (via a PR from the development branch) whenever a host model (currently just CAM or CAM-SIMA) needs a release tag.  If you are contributing something into development that needs to go into the main branch quickly please make it known in the PR description.
 
 ##  Removing old branches
 
