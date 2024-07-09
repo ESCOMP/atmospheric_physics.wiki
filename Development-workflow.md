@@ -10,11 +10,12 @@ Here you can find the list of steps for contributing your code, scripts, or bug 
 
 Instructions for how to make a fork on Github in general can be found online [here](https://docs.github.com/en/get-started/quickstart/fork-a-repo#forking-a-repository).  Just replace the example "Spoon-Knife repo with atmospheric_physics.
 
-**2.  Clone your fork to your local system:**
+**2.  Clone your fork to your local system, and checkout the development branch:**
 
 ```
    git clone https://github.com/<GitHub userid>/atmospheric_physics
    cd atmospheric_physics
+   git checkout development
 ```
 **3.  Add the NCAR repo as a remote to your locally cloned fork:**
 
@@ -33,10 +34,10 @@ Instructions for how to make a fork on Github in general can be found online [he
 **2.  Rebase your local forked branch to the NCAR version.  For example, assuming you are using the `main` branch:**
 
 ```
-   git rebase upstream/main
+   git rebase upstream/development
 ```
 
-Please note that you may also do a `git merge upstream/main` if you feel more comfortable with that method.  
+Please note that you may also do a `git merge upstream/development` if you feel more comfortable with that method.  
 
 If you then want to update your forked version on Github, then push your changes like so:
 
